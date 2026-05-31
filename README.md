@@ -4,6 +4,32 @@ This repository contains basic Python programs for learning electronic structure
 
 Each program should be read together with the corresponding section of the textbook. Users are encouraged to modify the input parameters, run the programs, and discuss how the output changes.
 
+## Quick Setup
+
+Install Python using Miniconda, create a virtual environment, and install the required Python packages before running the programs.
+
+```bash
+# 1. Install Miniconda
+# Download and install Miniconda from the official website.
+# After installation, restart the terminal.
+
+# 2. Create a virtual environment
+conda create -n electronic_structure python=3.11
+conda activate electronic_structure
+
+# 3. Install basic packages
+conda install numpy matplotlib
+
+# 4. Install scikit-image using pip
+pip install scikit-image
+```
+
+After activating the environment, each Python program can be executed as follows:
+
+```bash
+python EmptyLattice.py
+```
+
 ## Program List
 
 ### 1-1. `EmptyLattice.py`
