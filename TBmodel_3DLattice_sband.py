@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 """
+Please note that you need "pip install scikit-image" first.
 This script calculates and visualizes the electronic band structure and density of states (DOS)
 for a simple cubic lattice with anisotropic hopping parameters (tx, ty, tz). The main features
 of the program include:

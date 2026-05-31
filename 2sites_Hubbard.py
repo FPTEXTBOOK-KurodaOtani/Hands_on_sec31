@@ -101,7 +101,7 @@ def solve_two_site_hubbard(hopping, interaction,indices,particle_num=2):
 
 def main():
     t_val = -1.0 # hopping integral
-    U_val = 10.0 # Hubbard U parameter
+    U_val = 0.0 # Hubbard U parameter
 
 
     #--Using list comprehension with product to directly build the basis states.

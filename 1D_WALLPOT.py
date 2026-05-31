@@ -17,14 +17,13 @@ V0=2            # finit depth
 # =============================
 
 #--k point to be selected
-#k_target = np.pi / a # Boundary point
-k_target = 0   # Gamma point
+k_target = np.pi / a # Boundary point
+#k_target = 0   # Gamma point
 #k_target = np.pi /(2*a) # middle point
 
 #--Band index to be selected
-#state_index = 0 # lowest band
-
-state_index = 2 # second lowest band
+state_index = 0 # lowest band
+#state_index = 1 # second lowest band
 
 
 
