@@ -4,6 +4,17 @@ This repository contains basic Python programs for learning electronic structure
 
 Each program should be read together with the corresponding section of the textbook. Users are encouraged to modify the input parameters, run the programs, and discuss how the output changes.
 
+## Important notes and disclaimer
+
+Before running any calculation, please carefully check whether the computational cost of the input file is appropriate for the computational resources available to you.
+
+The required computational cost depends on the system size, cutoff energies, k-point mesh, number of bands, convergence criteria, and parallelization settings. Please make sure that the calculation is suitable for your computer, workstation, or supercomputer environment before execution.
+
+The input files and scripts in this repository are provided for educational and hands-on purposes. Although care has been taken in preparing them, we cannot take responsibility for any results, errors, losses, or problems caused by the use of these files.
+
+Users are responsible for checking the validity of the input files, calculation settings, convergence, numerical accuracy, and suitability for their own purpose.
+
+
 ## Quick Setup
 
 Install Python using Miniconda, create a virtual environment, and install the required Python packages before running the programs.
